@@ -39,7 +39,9 @@ jobs:
       - name: Health check and help tags
         run: |
           HITECHCLOUD_TOKEN=hbuat_placeholder nvim --headless --noplugin -u tests/minimal_init.lua \
-            -c "checkhealth hitechcloud" -c "w! ${RUNNER_TEMP}/health.txt" -c "qa!"
+            -c "checkhealth hitechcloud" -c "sleep 1" \
+            -c "lua for _, b in ipairs(vim.api.nvim_list_bufs()) do if vim.bo[b].filetype == 'checkhealth' or vim.api.nvim_buf_get_name(b):match('^health://') then vim.fn.writefile(vim.api.nvim_buf_get_lines(b, 0, -1, false), vim.env.RUNNER_TEMP .. '/health.txt') end end" \
+            -c "qa!"
           cat "${RUNNER_TEMP}/health.txt"
           grep -q "OK Credentials found" "${RUNNER_TEMP}/health.txt"
           ! grep -q "ERROR" "${RUNNER_TEMP}/health.txt"
