@@ -1,16 +1,18 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="hitechcloud.nvim: Browse your HiTechCloud account and set up MCP from Neovim, with only curl needed"></p>
 
 # hitechcloud.nvim
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-[HiTechCloud](https://hitechcloud.vn) for Neovim: list services, domains, DNS zones, invoices and
-support tickets, call any User API endpoint, and connect Neovim AI plugins (mcphub.nvim, avante.nvim,
-CodeCompanion) to the HiTechCloud customer MCP server. Same API, endpoints and safety rules as the
-[HiTechCloud VS Code extension](https://github.com/hitechcloudvn/hitechcloud-vscode).
+[HiTechCloud](https://hitechcloud.vn) for Neovim. List services, domains, DNS zones, invoices and tickets, call any User API endpoint, and connect mcphub.nvim, avante.nvim or CodeCompanion to the customer MCP server. It needs Neovim 0.10+ and curl (7.84+ recommended), with no other Lua dependency.
 
-Requirements: Neovim 0.10+ and curl (7.84+ recommended). No other Lua dependencies.
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-neovim-en.pptx), [PDF](docs/presentation/hitechcloud-neovim-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What you can do: Account lists; DNS records; Any API call; MCP snippets; Nothing on disk; Health check"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Type the command → Find credentials → Call the API → Show the result"></p>
 
 ## Install
 
@@ -134,6 +136,9 @@ require("hitechcloud").setup({
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 git clone --depth 1 https://github.com/nvim-lua/plenary.nvim .tests/plenary.nvim
 nvim --headless --noplugin -u tests/minimal_init.lua \
@@ -154,3 +159,7 @@ path. CI runs them on Neovim 0.10, stable and nightly.
 ## License
 
 [MIT](LICENSE)
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)

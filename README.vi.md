@@ -1,16 +1,18 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="hitechcloud.nvim: Xem tài khoản HiTechCloud và cấu hình MCP từ Neovim, chỉ cần curl"></p>
 
 # hitechcloud.nvim
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-[HiTechCloud](https://hitechcloud.vn) cho Neovim: xem dịch vụ, tên miền, vùng DNS, hoá đơn, ticket hỗ
-trợ, gọi bất kỳ endpoint nào của User API, và kết nối các plugin AI của Neovim (mcphub.nvim,
-avante.nvim, CodeCompanion) với MCP khách hàng của HiTechCloud. Cùng API, endpoint và quy tắc an toàn với
-[tiện ích VS Code của HiTechCloud](https://github.com/hitechcloudvn/hitechcloud-vscode).
+[HiTechCloud](https://hitechcloud.vn) cho Neovim. Xem dịch vụ, tên miền, vùng DNS, hoá đơn và ticket, gọi bất kỳ endpoint nào của User API, và nối mcphub.nvim, avante.nvim hoặc CodeCompanion với MCP khách hàng. Cần Neovim 0.10+ và curl (khuyên dùng 7.84+), không cần thư viện Lua nào khác.
 
-Yêu cầu: Neovim 0.10+ và curl (khuyên 7.84+). Không cần thư viện Lua nào khác.
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-neovim-vi.pptx), [PDF](docs/presentation/hitechcloud-neovim-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Bạn làm được gì: Danh sách; Bản ghi DNS; Gọi API tuỳ ý; Cấu hình MCP; Không ghi ra đĩa; Tự kiểm tra"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Gõ lệnh → Tìm thông tin đăng nhập → Gọi API → Hiện kết quả"></p>
 
 ## Cài đặt
 
@@ -131,6 +133,9 @@ require("hitechcloud").setup({
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-neovim/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 git clone --depth 1 https://github.com/nvim-lua/plenary.nvim .tests/plenary.nvim
 nvim --headless --noplugin -u tests/minimal_init.lua \
@@ -151,3 +156,7 @@ Neovim 0.10, stable và nightly.
 ## Giấy phép
 
 [MIT](LICENSE)
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
